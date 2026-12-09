@@ -1,6 +1,10 @@
 {
   "scores": [
     {
+      "name": "Zsigolo",
+      "score": 518008
+    },
+    {
       "name": "TestPlayer",
       "score": 12345
     }
