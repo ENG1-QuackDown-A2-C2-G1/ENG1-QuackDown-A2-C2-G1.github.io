@@ -219,6 +219,39 @@
             letter-spacing: 0.5px;
         }
 
+        /* Gantt Snapshots */
+        .gantt-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .gantt-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            border: 1px solid #e7ebf1;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+
+        .gantt-card h3 {
+            margin: 0 0 0.6rem;
+            color: #172b4d;
+            font-size: 1rem;
+        }
+
+        .gantt-card a {
+            display: block;
+        }
+
+        .gantt-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 1px solid #e2e7ee;
+            display: block;
+        }
+
         /* Footer */
         footer {
             text-align: center;
@@ -246,7 +279,8 @@
                 font-size: 2rem;
             }
 
-            .deliverables {
+            .deliverables,
+            .gantt-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -365,6 +399,41 @@
                     <div class="file-type">PDF DOCUMENT ↗</div>
                 </a>
 
+            </div>
+        </section>
+
+        <section>
+            <h2>Weekly Gantt Chart Snapshots</h2>
+            <p>Weekly planning snapshots showing how our Assessment 2 schedule progressed (click any image to view full size).</p>
+
+            <div class="gantt-grid">
+                <div class="gantt-card">
+                    <h3>Week 1 Gantt Chart</h3>
+                    <a href="Week%201%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%201%20Gantt%20chart.png" alt="Week 1 Gantt Chart">
+                    </a>
+                </div>
+
+                <div class="gantt-card">
+                    <h3>Week 2 Gantt Chart</h3>
+                    <a href="Week%202%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%202%20Gantt%20chart.png" alt="Week 2 Gantt Chart">
+                    </a>
+                </div>
+
+                <div class="gantt-card">
+                    <h3>Week 3 Gantt Chart</h3>
+                    <a href="Week%203%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%203%20Gantt%20chart.png" alt="Week 3 Gantt Chart">
+                    </a>
+                </div>
+
+                <div class="gantt-card">
+                    <h3>Week 4 Gantt Chart</h3>
+                    <a href="Week%204%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%204%20Gantt%20chart.png" alt="Week 4 Gantt Chart">
+                    </a>
+                </div>
             </div>
         </section>
 
