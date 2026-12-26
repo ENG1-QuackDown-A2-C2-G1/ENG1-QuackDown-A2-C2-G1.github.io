@@ -6,7 +6,7 @@
     <title>ENG1 Group 2 Team 1 — Assessment 2</title>
 
     <style>
-        * {
+- {
             box-sizing: border-box;
         }
 
@@ -222,13 +222,15 @@
         /* Gantt Snapshots */
         .gantt-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            width: 140%;
+            margin-left: -20%;
         }
 
         .gantt-card {
             background: white;
-            padding: 1rem;
+            padding: 0.85rem;
             border-radius: 10px;
             border: 1px solid #e7ebf1;
             box-shadow: 0 2px 10px rgba(0,0,0,0.04);
@@ -237,11 +239,7 @@
         .gantt-card h3 {
             margin: 0 0 0.6rem;
             color: #172b4d;
-            font-size: 1rem;
-        }
-
-        .gantt-card a {
-            display: block;
+            font-size: 0.95rem;
         }
 
         .gantt-card img {
@@ -279,9 +277,14 @@
                 font-size: 2rem;
             }
 
-            .deliverables,
+            .deliverables {
+                grid-template-columns: 1fr;
+            }
+
             .gantt-grid {
                 grid-template-columns: 1fr;
+                width: 100%;
+                margin-left: 0;
             }
 
             main {
@@ -407,30 +410,22 @@
             <div class="gantt-grid">
                 <div class="gantt-card">
                     <h3>Week 1 Gantt Chart</h3>
-                    <a href="Week%201%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
-                        <img src="Week%201%20Gantt%20chart.png" alt="Week 1 Gantt Chart">
-                    </a>
+                    <img src="Week%201%20Gantt%20chart.png" alt="Week 1 Gantt Chart">
                 </div>
 
                 <div class="gantt-card">
                     <h3>Week 2 Gantt Chart</h3>
-                    <a href="Week%202%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
-                        <img src="Week%202%20Gantt%20chart.png" alt="Week 2 Gantt Chart">
-                    </a>
+                    <img src="Week%202%20Gantt%20chart.png" alt="Week 2 Gantt Chart">
                 </div>
 
                 <div class="gantt-card">
                     <h3>Week 3 Gantt Chart</h3>
-                    <a href="Week%203%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
-                        <img src="Week%203%20Gantt%20chart.png" alt="Week 3 Gantt Chart">
-                    </a>
+                    <img src="Week%203%20Gantt%20chart.png" alt="Week 3 Gantt Chart">
                 </div>
 
                 <div class="gantt-card">
                     <h3>Week 4 Gantt Chart</h3>
-                    <a href="Week%204%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
-                        <img src="Week%204%20Gantt%20chart.png" alt="Week 4 Gantt Chart">
-                    </a>
+                    <img src="Week%204%20Gantt%20chart.png" alt="Week 4 Gantt Chart">
                 </div>
             </div>
         </section>
