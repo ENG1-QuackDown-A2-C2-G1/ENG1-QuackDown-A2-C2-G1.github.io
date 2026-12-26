@@ -6,7 +6,7 @@
     <title>ENG1 Group 2 Team 1 — Assessment 2</title>
 
     <style>
-- {
+        * {
             box-sizing: border-box;
         }
 
@@ -222,15 +222,13 @@
         /* Gantt Snapshots */
         .gantt-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 12px;
-            width: 180%;
-            margin-left: -40%;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
         }
 
         .gantt-card {
             background: white;
-            padding: 0.85rem;
+            padding: 1rem;
             border-radius: 10px;
             border: 1px solid #e7ebf1;
             box-shadow: 0 2px 10px rgba(0,0,0,0.04);
@@ -239,16 +237,88 @@
         .gantt-card h3 {
             margin: 0 0 0.6rem;
             color: #172b4d;
-            font-size: 0.95rem;
+            font-size: 1rem;
+        }
+
+        .gantt-card a {
+            display: block;
+            text-decoration: none;
         }
 
         .gantt-card img {
             width: 100%;
-            height: 360px;
-            object-fit: cover;
+            height: auto;
             border-radius: 6px;
             border: 1px solid #e2e7ee;
             display: block;
+        }
+
+        .gantt-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 0.6rem;
+            font-size: 0.82rem;
+        }
+
+        .gantt-actions a {
+            color: #238b7c;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .gantt-actions a:hover {
+            text-decoration: underline;
+        }
+
+        /* Lightbox Modal */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(16, 32, 59, 0.9);
+            z-index: 1000;
+            padding: 2rem;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .lightbox.open {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 95vw;
+            max-height: 82vh;
+            border-radius: 8px;
+            background: white;
+        }
+
+        .lightbox-bar {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            color: white;
+        }
+
+        .lightbox-bar a,
+        .lightbox-bar button {
+            background: #238b7c;
+            color: white;
+            border: none;
+            padding: 0.55rem 1rem;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .lightbox-bar button.close-btn {
+            background: #e9eef5;
+            color: #172b4d;
         }
 
         /* Footer */
@@ -278,18 +348,9 @@
                 font-size: 2rem;
             }
 
-            .deliverables {
-                grid-template-columns: 1fr;
-            }
-
+            .deliverables,
             .gantt-grid {
                 grid-template-columns: 1fr;
-                width: 100%;
-                margin-left: 0;
-            }
-
-            .gantt-card img {
-                height: auto;
             }
 
             main {
@@ -415,22 +476,46 @@
             <div class="gantt-grid">
                 <div class="gantt-card">
                     <h3>Week 1 Gantt Chart</h3>
-                    <img src="Week%201%20Gantt%20chart.png" alt="Week 1 Gantt Chart">
+                    <a href="Week%201%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%201%20Gantt%20chart.png" alt="Week 1 Gantt Chart">
+                    </a>
+                    <div class="gantt-actions">
+                        <a href="javascript:void(0)" onclick="openLightbox('Week%201%20Gantt%20chart.png', 'Week 1 Gantt Chart')">Zoom View</a>
+                        <a href="Week%201%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">Open PNG ↗</a>
+                    </div>
                 </div>
 
                 <div class="gantt-card">
                     <h3>Week 2 Gantt Chart</h3>
-                    <img src="Week%202%20Gantt%20chart.png" alt="Week 2 Gantt Chart">
+                    <a href="Week%202%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%202%20Gantt%20chart.png" alt="Week 2 Gantt Chart">
+                    </a>
+                    <div class="gantt-actions">
+                        <a href="javascript:void(0)" onclick="openLightbox('Week%202%20Gantt%20chart.png', 'Week 2 Gantt Chart')">Zoom View</a>
+                        <a href="Week%202%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">Open PNG ↗</a>
+                    </div>
                 </div>
 
                 <div class="gantt-card">
                     <h3>Week 3 Gantt Chart</h3>
-                    <img src="Week%203%20Gantt%20chart.png" alt="Week 3 Gantt Chart">
+                    <a href="Week%203%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%203%20Gantt%20chart.png" alt="Week 3 Gantt Chart">
+                    </a>
+                    <div class="gantt-actions">
+                        <a href="javascript:void(0)" onclick="openLightbox('Week%203%20Gantt%20chart.png', 'Week 3 Gantt Chart')">Zoom View</a>
+                        <a href="Week%203%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">Open PNG ↗</a>
+                    </div>
                 </div>
 
                 <div class="gantt-card">
                     <h3>Week 4 Gantt Chart</h3>
-                    <img src="Week%204%20Gantt%20chart.png" alt="Week 4 Gantt Chart">
+                    <a href="Week%204%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">
+                        <img src="Week%204%20Gantt%20chart.png" alt="Week 4 Gantt Chart">
+                    </a>
+                    <div class="gantt-actions">
+                        <a href="javascript:void(0)" onclick="openLightbox('Week%204%20Gantt%20chart.png', 'Week 4 Gantt Chart')">Zoom View</a>
+                        <a href="Week%204%20Gantt%20chart.png" target="_blank" rel="noopener noreferrer">Open PNG ↗</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -541,6 +626,15 @@
     </footer>
 </div>
 
+<div id="lightbox" class="lightbox" onclick="if (event.target === this) closeLightbox();">
+    <img id="lightbox-img" src="" alt="Expanded Gantt Chart">
+    <div class="lightbox-bar">
+        <span id="lightbox-title"></span>
+        <a id="lightbox-raw" href="#" target="_blank" rel="noopener noreferrer">Open Raw PNG ↗</a>
+        <button class="close-btn" type="button" onclick="closeLightbox()">Close</button>
+    </div>
+</div>
+
 <script>
     function switchTab(tab) {
         const isA2 = tab === 'a2';
@@ -558,6 +652,18 @@
             : 'ENG1 Team 10 Group 2 — Assessment 1';
 
         history.replaceState(null, '', isA2 ? '#assessment2' : '#assessment1');
+    }
+
+    function openLightbox(src, title) {
+        document.getElementById('lightbox-img').src = src;
+        document.getElementById('lightbox-title').textContent = title;
+        document.getElementById('lightbox-raw').href = src;
+        document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('open');
+        document.getElementById('lightbox-img').src = '';
     }
 
     if (window.location.hash === '#assessment1') {
